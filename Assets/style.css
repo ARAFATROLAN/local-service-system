@@ -1,0 +1,213 @@
+/* ---------------- General Page Setup ---------------- */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* fading gradient */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* ---------------- Auth Pages (Login/Register) ---------------- */
+/* ---------------- Auth Container / Login Background ---------------- */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Login card */
+.login-card {
+  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* Buttons hover */
+.btn-hover {
+  transition: all 0.3s ease;
+}
+
+.btn-hover:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+/*register card */
+
+.login-card,
+.register-card {
+  width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover,
+.register-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* Card Title */
+.login-card h3,
+.register-card h3 {
+  color: #2575fc;
+  font-weight: 600;
+}
+
+/* Input Focus */
+.form-control:focus {
+  box-shadow: 0 0 8px rgba(37,117,252,0.5);
+  border-color: #2575fc;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #2575fc;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-hover:hover {
+  background-color: #6a11cb;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+/* Register text */
+.text-register {
+  font-size: 0.9rem;
+}
+
+/* ---------------- Dashboard Cards ---------------- */
+.dashboard-card {
+  border-radius: 12px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.dashboard-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* Card Background Colors */
+.bg-info { background-color: #17a2b8 !important; }
+.bg-warning { background-color: #ffc107 !important; color: #000 !important; }
+.bg-success { background-color: #28a745 !important; }
+
+/* Status Badges */
+.badge-pending { background-color: #ffc107; color: #000; }
+.badge-progress { background-color: #17a2b8; color: #fff; }
+.badge-completed { background-color: #28a745; color: #fff; }
+
+/* Tables */
+.table thead {
+  background-color: #2575fc;
+  color: white;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f2f2f2;
+}
+
+/* Page Titles */
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+  color: #333;
+}
+/* ---------------- Create/Edit Request Card ---------------- */
+.request-card {
+  width: 450px;
+  padding: 30px;
+  border-radius: 15px;
+  background-color: #fff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.request-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* Form input focus */
+.request-card .form-control:focus {
+  box-shadow: 0 0 8px rgba(37,117,252,0.5);
+  border-color: #2575fc;
+}
+/* ---------------- Status Badges ---------------- */
+.badge-pending {
+  background-color: #ffc107;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.badge-progress {
+  background-color: #17a2b8;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+.badge-completed {
+  background-color: #28a745;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 12px;
+}
+
+/* Table hover effect */
+.table-hover tbody tr:hover {
+  background-color: rgba(37,117,252,0.1);
+  transition: background-color 0.3s ease;
+}
+
+/* Action buttons hover effect */
+.btn-hover {
+  transition: all 0.3s ease;
+}
+.btn-hover:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
